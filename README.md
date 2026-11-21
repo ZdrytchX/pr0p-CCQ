@@ -1,7 +1,7 @@
 # pr0p-CCQ
 CrapShack's Custom Quads - Made using [x3kim's garage tool](https://eco-pr0p.x3kim.de/garage/) for VTX_SLAYER's [pr0p.dev](https://pr0p.dev/), an FPV drone racing game which runs on SimITL, a Betaflight SITL wrapper so they should also work with [hammerill's LibFPV](https://github.com/hammerill/libfpv) for the time being. As far as I know, [some](https://github.com/hammerill/libfpv/commit/a55b53f7b3ac477fa91e3df0a06875764069404b) of my drone configurations have already been incorporated to their fork
 
-To install for pr0p, download the config folder and dump under `C:\Users\[username]\AppData\LocalLow\sigsegowl\pr0p\config` if on windows.
+To install for pr0p, download the config folder and dump under `%localappdata%low\LocalLow\sigsegowl\pr0p\config` if on windows. For libfpv extract the contents out of the config folder and place the subfolders under `%APPDATA%\libfpv\presets`
 
 # List of Quads:
 

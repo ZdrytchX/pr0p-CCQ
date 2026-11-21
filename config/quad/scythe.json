@@ -1,0 +1,66 @@
+{
+    "version": 4,
+    "name": "Scythe (3.5\") (16mm motors)",
+    "fileName": "scythe",
+    "buildIn": false,
+    "description": "The Scythe is an ultra-lightweight 3.5\" custom racer build by RecursionLabs with an AUW of only ~140g. This is a what-if heavier but more powerful build if it had modern 16mm motors",
+    "frameDragArea": {
+        "x": 0.0038,
+        "y": 0.0052,
+        "z": 0.0013
+    },
+    "frameDragConstant": 1.149999976158142,
+    "mass": 0.052,
+    "invInertia": {
+        "x": 1500,
+        "y": 780,
+        "z": 1350
+    },
+    "gyroBaseNoiseAmp": 0.014999999664723873,
+    "gyrobaseNoiseFreq": 333,
+    "frameHarmonic1Amp": 0.013000000268220901,
+    "frameHarmonic1Freq": 300,
+    "frameHarmonic2Amp": 0.006000000052154064,
+    "frameHarmonic2Freq": 600,
+    "minPropWashSpeed": 2.5,
+    "maxPropWashSpeed": 16,
+    "propWashAngleOfAttack": 0.14000000059604645,
+    "propWashFactor": 0.6700000166893005,
+    "maxGroundEffectDist": 0.5,
+    "motor1Pos": {
+        "x": 0.06,
+        "y": 0.004800000227987766,
+        "z": -0.061000000685453415
+    },
+    "motor2Pos": {
+        "x": 0.05999999865889549,
+        "y": 0.004800000227987766,
+        "z": 0.05900000035762787
+    },
+    "motor3Pos": {
+        "x": -0.05999999865889549,
+        "y": 0.004800000227987766,
+        "z": -0.061000000685453415
+    },
+    "motor4Pos": {
+        "x": -0.05999999865889549,
+        "y": 0.004800000227987766,
+        "z": 0.05900000035762787
+    },
+    "motor1Dir": -1,
+    "motor2Dir": 1,
+    "motor3Dir": 1,
+    "motor4Dir": -1,
+    "motorVariance": {
+        "x": 1,
+        "y": 0.9800000190734863,
+        "z": 0.9900000095367432,
+        "w": 1.0099999904632568
+    },
+    "motor": "Fcycle 16mm 41000kV",
+    "propeller": "SBanged 3.5x2.5x3",
+    "battery": "SHL 4s 680mah LiHV",
+    "vtx": "25mW analog vtx",
+    "soundMaxRpm": 55000,
+    "model": "vtx-slayer-one(4\")"
+}

@@ -1,0 +1,66 @@
+{
+    "version": 4,
+    "name": "SupaW Hoop 80",
+    "fileName": "supaW-Hoop-80",
+    "buildIn": false,
+    "description": "An 80mm racing superwhoop based on the widely popular \"75 pro\" 80mm tiny-cinewhoop frame but retrofitted with 1003 motors and reinforced with carbon fibre arms",
+    "frameDragArea": {
+        "x": 0.0019,
+        "y": 0.0032,
+        "z": 0.0017
+    },
+    "frameDragConstant": 1.25,
+    "mass": 0.0115,
+    "invInertia": {
+        "x": 10360,
+        "y": 7030,
+        "z": 9880
+    },
+    "gyroBaseNoiseAmp": 0.03999999910593033,
+    "gyrobaseNoiseFreq": 500,
+    "frameHarmonic1Amp": 0.008,
+    "frameHarmonic1Freq": 350,
+    "frameHarmonic2Amp": 0.00625,
+    "frameHarmonic2Freq": 550,
+    "minPropWashSpeed": 0.5,
+    "maxPropWashSpeed": 8,
+    "propWashAngleOfAttack": 0.11999999731779099,
+    "propWashFactor": 0.5,
+    "maxGroundEffectDist": 0.125,
+    "motor1Pos": {
+        "x": 0.05656,
+        "y": 0.0005000000237487257,
+        "z": -0.05656
+    },
+    "motor2Pos": {
+        "x": 0.05656,
+        "y": 0.0005000000237487257,
+        "z": 0.05656
+    },
+    "motor3Pos": {
+        "x": -0.05656,
+        "y": 0.0005000000237487257,
+        "z": -0.05656
+    },
+    "motor4Pos": {
+        "x": -0.05656,
+        "y": 0.0005000000237487257,
+        "z": 0.05656
+    },
+    "motor1Dir": -1,
+    "motor2Dir": 1,
+    "motor3Dir": 1,
+    "motor4Dir": -1,
+    "motorVariance": {
+        "x": 0.996999979019165,
+        "y": 1.0010000467300415,
+        "z": 0.9989999532699585,
+        "w": 1
+    },
+    "motor": "R-Paowah 1003 GTR 22000kv",
+    "propeller": "Pfan 1816 PC3",
+    "battery": "GoblinII 1S 680mah",
+    "vtx": "cheap 25mW analog vtx",
+    "soundMaxRpm": 65000,
+    "model": "vtx-slayer-one(3\")"
+}

@@ -1,0 +1,22 @@
+{
+    "version": 3,
+    "name": "Pfan 1816 PC3",
+    "fileName": "Pfan-1816-PC3",
+    "buildIn": false,
+    "description": "A durable but heavy 45mm, 1.6-inch-pitch, three-blade whoop propeller weighing 0.5g and designed for 1002 to 1204 motors on open-prop outdoor toothpick or lightweight freestyle frames.\nWARNING: Requires careful PID tuning!\nNothing in the manual says you can't use it in a ducted whoop though?",
+    "bladeCount": 3,
+    "propMaxRpm": 56635,
+    "propAudioPitch": 1,
+    "propAFactor": 2e-10,
+    "propTorqueFactor": 0.007,
+    "propInertia": 3.8e-8,
+    "propThrustFactor": {
+        "x": -0.0007,
+        "y": -0.003,
+        "z": 1.1662
+    },
+    "propHarmonic1Amp": 0.0020000000949949026,
+    "propHarmonic2Amp": 0.009999999776482582,
+    "mass": 0.0005,
+    "durability": 4
+}

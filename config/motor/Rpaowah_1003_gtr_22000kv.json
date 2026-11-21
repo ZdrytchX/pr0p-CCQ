@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "name": "R-Paowah 1003 GTR 22000kv",
+    "fileName": "Rpaowah_1003_gtr_22000kv",
+    "buildIn": false,
+    "description": "Featuring a 3mm tall stator and a narrower flux ring, this motor is built for ultralightweight freestyle SBANG and 75mm pro class to 85mm (2\") racing whoop and lightweight toothpick builds on 1S power. Be careful of melting your motors as these motors WILL RUN HOT!",
+    "motorKV": 19200,
+    "motorR": 0.05,
+    "motorI0": 1.55,
+    "motorRth": 90,
+    "motorCth": 0.25,
+    "motorMaxT": 150,
+    "motorImbalance": {
+        "x": 1.25,
+        "y": 1.125,
+        "z": 1.5
+    },
+    "mass": 0.0034500000000000004
+}

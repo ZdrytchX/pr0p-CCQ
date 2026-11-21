@@ -1,0 +1,66 @@
+{
+    "version": 4,
+    "name": "Jankstein (4\")",
+    "fileName": "jankstein-4",
+    "buildIn": false,
+    "description": "Made from crappy aliexprop parts, but overpropped to 4\" x 3\" triblades",
+    "frameDragArea": {
+        "x": 0.003984999842941761,
+        "y": 0.005499999970197678,
+        "z": 0.001353000057861209
+    },
+    "frameDragConstant": 1.149999976158142,
+    "mass": 0.09200000017881393,
+    "invInertia": {
+        "x": 900,
+        "y": 510,
+        "z": 870
+    },
+    "gyroBaseNoiseAmp": 0.014999999664723873,
+    "gyrobaseNoiseFreq": 333,
+    "frameHarmonic1Amp": 0.013000000268220901,
+    "frameHarmonic1Freq": 300,
+    "frameHarmonic2Amp": 0.006000000052154064,
+    "frameHarmonic2Freq": 600,
+    "minPropWashSpeed": 2.5,
+    "maxPropWashSpeed": 16,
+    "propWashAngleOfAttack": 0.14000000059604645,
+    "propWashFactor": 0.6700000166893005,
+    "maxGroundEffectDist": 0.5,
+    "motor1Pos": {
+        "x": 0.072,
+        "y": 0.004800000227987766,
+        "z": -0.073
+    },
+    "motor2Pos": {
+        "x": 0.072,
+        "y": 0.004800000227987766,
+        "z": 0.071
+    },
+    "motor3Pos": {
+        "x": -0.072,
+        "y": 0.004800000227987766,
+        "z": -0.073
+    },
+    "motor4Pos": {
+        "x": -0.072,
+        "y": 0.004800000227987766,
+        "z": 0.071
+    },
+    "motor1Dir": -1,
+    "motor2Dir": 1,
+    "motor3Dir": 1,
+    "motor4Dir": -1,
+    "motorVariance": {
+        "x": 1,
+        "y": 0.9800000190734863,
+        "z": 0.9900000095367432,
+        "w": 1.0099999904632568
+    },
+    "motor": "TBob 1604.5 3650kV",
+    "propeller": "SProp 4x3x3",
+    "battery": "SHL 4s 1100mah",
+    "vtx": "25mW hdzero vtx",
+    "soundMaxRpm": 45000,
+    "model": "vtx-slayer-one(4\")"
+}

@@ -6,7 +6,7 @@
     "description": "A moderately high-performance 1S Tinywhoop cell for 70 to 85mm class of tiny whoops and toothpicks.\nManufacturer says it can deliver about 40A continuous comfortably, but can it really?\nDon't forget to protect your naked cells with a heat shrink lipo condom!",
     "maxVoltageSag": 0.5,
     "batCellCount": 1,
-    "batCapacityCharged": 705,
-    "batCapacity": 670,
+    "batCapacityCharged": 692,
+    "batCapacity": 656,
     "mass": 0.0165
 }

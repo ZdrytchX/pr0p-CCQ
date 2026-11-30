@@ -1,0 +1,12 @@
+{
+    "version": 3,
+    "name": "SHL Black V2 4s 1100mah",
+    "fileName": "shl-4s-1100mah-black",
+    "buildIn": false,
+    "description": "Brand new 4S pack, wrapped up in fibreglass tape for protection and delivering more than needed to at the cost of a slight weight penalty",
+    "maxVoltageSag": 0.8,
+    "batCellCount": 4,
+    "batCapacityCharged": 1100,
+    "batCapacity": 1100,
+    "mass": 0.143
+}

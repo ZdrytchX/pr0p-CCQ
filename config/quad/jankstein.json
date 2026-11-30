@@ -3,17 +3,17 @@
     "name": "Jankstein (3.5\")",
     "fileName": "jankstein",
     "buildIn": false,
-    "description": "Made from crappy aliexprop parts",
+    "description": "Made from crappy aliexprop parts. Arguably overlaiden for a 3.5\" by a battery that's got enough juice to last 6-7 laps at low throttle.",
     "frameDragArea": {
-        "x": 0.003984999842941761,
-        "y": 0.005499999970197678,
-        "z": 0.001353000057861209
+        "x": 0.006,
+        "y": 0.0067,
+        "z": 0.0021
     },
-    "frameDragConstant": 1.149999976158142,
-    "mass": 0.09099999815225601,
+    "frameDragConstant": 1.25,
+    "mass": 0.105,
     "invInertia": {
-        "x": 920,
-        "y": 520,
+        "x": 820,
+        "y": 450,
         "z": 880
     },
     "gyroBaseNoiseAmp": 0.014999999664723873,
@@ -28,24 +28,24 @@
     "propWashFactor": 0.6700000166893005,
     "maxGroundEffectDist": 0.5,
     "motor1Pos": {
-        "x": 0.072,
+        "x": 0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": -0.073
+        "z": -0.071
     },
     "motor2Pos": {
-        "x": 0.072,
+        "x": 0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": 0.071
+        "z": 0.073
     },
     "motor3Pos": {
-        "x": -0.072,
+        "x": -0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": -0.073
+        "z": -0.071
     },
     "motor4Pos": {
-        "x": -0.072,
+        "x": -0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": 0.071
+        "z": 0.073
     },
     "motor1Dir": -1,
     "motor2Dir": 1,
@@ -59,8 +59,8 @@
     },
     "motor": "TBob 1604.5 3650kV",
     "propeller": "SBanged 3.5x2.5x3",
-    "battery": "SHL 4s 1100mah",
+    "battery": "SHL Black V2 4s 1100mah",
     "vtx": "25mW hdzero vtx",
-    "soundMaxRpm": 45000,
-    "model": "vtx-slayer-one(4\")"
+    "soundMaxRpm": 55000,
+    "model": "vtx-slayer-one(3\")"
 }

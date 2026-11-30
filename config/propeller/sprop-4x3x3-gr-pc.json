@@ -1,0 +1,22 @@
+{
+    "version": 3,
+    "name": "SProp 4x3x3PC",
+    "fileName": "sprop-4x3x3-gr-pc",
+    "buildIn": false,
+    "description": "A lightweight 4x3x3 propeller that tends to bend and fracture at the hub more than the bigger props. These propellers have a squared off tip to maximise thrust on 4\" racing builds at lot speeds but may put excessive strain on motors.",
+    "bladeCount": 3,
+    "propMaxRpm": 36000,
+    "propAudioPitch": 1,
+    "propAFactor": 2.5e-9,
+    "propTorqueFactor": 0.0102,
+    "propInertia": 0.0000022,
+    "propThrustFactor": {
+        "x": -0.002,
+        "y": -0.108,
+        "z": 6.75
+    },
+    "propHarmonic1Amp": 0.10000000149011612,
+    "propHarmonic2Amp": 0.30000001192092896,
+    "mass": 0.0022,
+    "durability": 1.3
+}

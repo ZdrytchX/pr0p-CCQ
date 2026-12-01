@@ -5,47 +5,47 @@
     "buildIn": false,
     "description": "Made from crappy aliexprop parts. Arguably overlaiden for a 3.5\" by a battery that's got enough juice to last 6-7 laps at low throttle.",
     "frameDragArea": {
-        "x": 0.006,
-        "y": 0.0067,
-        "z": 0.0021
+        "x": 0.00635,
+        "y": 0.0071,
+        "z": 0.002813
     },
-    "frameDragConstant": 1.25,
-    "mass": 0.105,
+    "frameDragConstant": 1.375,
+    "mass": 0.10499999672174454,
     "invInertia": {
-        "x": 820,
-        "y": 450,
-        "z": 880
+        "x": 900,
+        "y": 820,
+        "z": 1050
     },
     "gyroBaseNoiseAmp": 0.014999999664723873,
-    "gyrobaseNoiseFreq": 333,
-    "frameHarmonic1Amp": 0.013000000268220901,
-    "frameHarmonic1Freq": 300,
-    "frameHarmonic2Amp": 0.006000000052154064,
+    "gyrobaseNoiseFreq": 500,
+    "frameHarmonic1Amp": 0.02,
+    "frameHarmonic1Freq": 550,
+    "frameHarmonic2Amp": 0.012,
     "frameHarmonic2Freq": 600,
     "minPropWashSpeed": 2.5,
     "maxPropWashSpeed": 16,
-    "propWashAngleOfAttack": 0.14000000059604645,
+    "propWashAngleOfAttack": 0.15,
     "propWashFactor": 0.6700000166893005,
     "maxGroundEffectDist": 0.5,
     "motor1Pos": {
         "x": 0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": -0.071
+        "z": -0.07
     },
     "motor2Pos": {
         "x": 0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": 0.073
+        "z": 0.074
     },
     "motor3Pos": {
         "x": -0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": -0.071
+        "z": -0.07
     },
     "motor4Pos": {
         "x": -0.07199999690055847,
         "y": 0.004800000227987766,
-        "z": 0.073
+        "z": 0.074
     },
     "motor1Dir": -1,
     "motor2Dir": 1,

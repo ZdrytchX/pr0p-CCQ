@@ -3,17 +3,17 @@
     "name": "TBob 1604.5 3650kV",
     "fileName": "tbobby-16045-3650kV-mine",
     "buildIn": false,
-    "description": "A couple of dudes wished to get 3mm propnuts on 3.5\" motors. And thus they came into existence (or so they thought - they actually existed prior but nobody gave a fork).",
-    "motorKV": 3625,
-    "motorR": 0.153,
+    "description": "A couple of dudes wished to get 3mm propnuts on 3.5\" motors. And thus they came into existence (or so they thought - they actually existed prior but nobody gave a fork).\nThe motors are highly durable but they come at the cost of limited cooling airflow.",
+    "motorKV": 3650,
+    "motorR": 0.15299999713897705,
     "motorI0": 1,
-    "motorRth": 38,
-    "motorCth": 11,
+    "motorRth": 37,
+    "motorCth": 6,
     "motorMaxT": 125,
     "motorImbalance": {
         "x": 18.5,
         "y": 7.699999809265137,
         "z": 6.400000095367432
     },
-    "mass": 0.013
+    "mass": 0.013000000268220901
 }
